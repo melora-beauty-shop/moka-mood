@@ -39,8 +39,7 @@ const ANALYTICS = { yandex: '115233137', google: '' };
 if (/^\d+$/.test(ANALYTICS.yandex)) {
   window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments)};window.ym.l=Date.now();
   const s=document.createElement('script');s.async=true;s.src='https://mc.yandex.ru/metrika/tag.js';document.head.append(s);
-  ym(Number(ANALYTICS.yandex),'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false});
-}
+ym(Number(ANALYTICS.yandex),'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:false,trackHash:true});}
 if(/^G-[A-Z0-9]+$/i.test(ANALYTICS.google)){
   window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
   const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(ANALYTICS.google);document.head.append(s);
